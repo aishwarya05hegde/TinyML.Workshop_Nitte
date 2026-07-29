@@ -1,0 +1,10 @@
+11:38:40 **** Incremental Build of configuration Debug for project interfacing_BH1750_light_sensor ****
+make -j16 all 
+arm-none-eabi-size  interfacing_BH1750_light_sensor.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24384	    104	   2152	  26640	   6810	interfacing_BH1750_light_sensor.elf
+Finished building: default.size.stdout
+ 
+
+11:38:42 Build Finished. 0 errors, 0 warnings. (took 1s.604ms)
+
